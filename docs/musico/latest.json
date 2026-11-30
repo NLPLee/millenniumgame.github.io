@@ -3,7 +3,7 @@
   "platforms": {
     "ios": {
       "version": "1.4.0",
-      "build": 70,
+      "build": 71,
       "installUrl": "https://nlplee.github.io/millenniumgame.github.io/musico/"
     }
   }
