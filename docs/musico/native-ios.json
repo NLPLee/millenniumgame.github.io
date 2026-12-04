@@ -4,8 +4,8 @@
     "ios": {
       "version": "1.4.0",
       "build": 80,
-      "origin": "https://accommodation-foo-footage-donated.trycloudflare.com",
-      "signature": "4ca0a324e505013dd37c827ab38597c5043ed55f439f08237b5c4f7138e71eb7"
+      "origin": "https://jungle-browser-experiments-polyphonic.trycloudflare.com",
+      "signature": "9c59527d665b84c9eef15328785c2e48afd473df4259c6987158a1e14396d7d2"
     }
   }
 }
