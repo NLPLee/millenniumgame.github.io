@@ -4,8 +4,8 @@
     "ios": {
       "version": "1.4.0",
       "build": 80,
-      "origin": "https://prayers-bingo-stevens-broker.trycloudflare.com",
-      "signature": "2f8caf9c67111dc6c134882303a42727e00cc5b02ec67442cb6584472b11ec03"
+      "origin": "https://bookstore-nottingham-avi-boulder.trycloudflare.com",
+      "signature": "d9d9c2444737f1dd9efd1338ebac80e0362267b56763f201e0494a62743a38fc"
     }
   }
 }
