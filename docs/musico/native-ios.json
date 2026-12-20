@@ -4,8 +4,8 @@
     "ios": {
       "version": "1.4.0",
       "build": 80,
-      "origin": "https://highlighted-wins-receive-promo.trycloudflare.com",
-      "signature": "678b2ff8a29a191ac12a90c90395a5bc33ab08f13ad92c1a19d43fb4423d7c78"
+      "origin": "https://alex-toolkit-battle-particle.trycloudflare.com",
+      "signature": "5e9961c79f9178a843dcde650ed0fe44382cfe7a4eace73582cb40960ea6d979"
     }
   }
 }
